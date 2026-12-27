@@ -1,7 +1,7 @@
 # Salut, moi c’est nuageeee ☁️
 
 Bienvenue sur mon profil GitHub !  
-Je suis **Administrateur Systèmes et Réseaux**, passionné par tout ce qui touche à l’infra, à l’automatisation et aux outils qui simplifient la vie des admins.
+Je suis **Développeur Linux & open source, agent de maintenance industrielle**, passionné par tout ce qui touche à l’infra, à l’automatisation et aux outils qui simplifient la vie des admins.
 
 ---
 
